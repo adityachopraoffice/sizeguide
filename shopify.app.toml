@@ -34,3 +34,6 @@ automatically_update_urls_on_dev = true
 url = "https://sizeguide-cyan.vercel.app/api"
 subpath = "sizeguide"
 prefix = "apps"
+
+[network_access]
+allowed_sources = []
